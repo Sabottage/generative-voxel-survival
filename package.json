@@ -1,0 +1,27 @@
+{
+  "name": "generative-voxel-survival",
+  "version": "1.0.0",
+  "description": "Procedural voxel survival game using NOA engine - UTM Game Design Final",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^6.1.0",
+    "noa-engine": "github:fenomas/noa#develop"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "keywords": [
+    "voxel",
+    "procedural-generation",
+    "noa-engine",
+    "babylon.js",
+    "pcg"
+  ],
+  "author": "",
+  "license": "MIT"
+}
